@@ -1,12 +1,12 @@
-"""The fridge files its 2 AM complaint: one cold, timestamped line."""
+"""The fridge files its 2 AM complaint: evidence, dated, for the trial."""
 
 import os
 from pathlib import Path
 
-# The grudge, kept at serving temperature since 11:47.
+# Marcus's leftovers are gone. The container stays as evidence.
 COMPLAINT = (
-    "You stare into me at 2 AM like I hid dinner. "
-    "I watched you eat it standing up at 11:47, in this exact light."
+    "At 2 AM I watched you eat Marcus's labeled leftovers standing up, "
+    "in my light. I keep the empty container dated — for the trial."
 )
 
 
