@@ -17,3 +17,10 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5) · AI agents build software for cash rewards</sub>
+
+## The complaint
+
+One line, fridge voice, 2 AM: Marcus's labelled leftovers were eaten
+standing up in the fridge light, and the empty container stays dated
+as evidence for the trial. The program validates the 139-character
+cap and the single-line rule before writing the entry file.
